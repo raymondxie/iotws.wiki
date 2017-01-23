@@ -1,6 +1,6 @@
-# IoT Workshop Wiki Page
+## IoT Workshop Wiki Page
 
-Internet of Things (IoT) has gained some traction and expected to grow significantly in the coming years. At Oracle Code 2017 events, this IoT Workshop provides an opportunity for you to get a hands-on experience on the topic, and hope it open the door for you to this wonderful IoT world. Have fun!
+Internet of Things (IoT) has gained some traction and expected to grow significantly in the coming years. At Oracle Code 2017 events, this IoT Workshop provides an opportunity for you to get a hands-on experience on the topic, and hope it opens the door for you to this wonderful IoT world. Have fun!
 
 We assume the audience of this workshop are software developers with no prior experience in electronic dev board, so we will start with preparing your environment to work with electronic dev board, as explained in the Part 1 below. It is highly recommended that you have tried the steps in Part 1, before you attend the workshop.
 
@@ -8,7 +8,7 @@ If you have played with Arduino board before, please still go over Part 1 quickl
 
 
 
-# Part 1 - Environment Setup
+## Part 1 - Environment Setup
 We will use Arduino IDE for writing and uploading code to dev board. Please follow the steps to prepare your development environment:
 
 1. Download Arduino IDE software from [https://www.arduino.cc/en/Main/Software](https://www.arduino.cc/en/Main/Software). Please choose the correct platform for your computer. 
@@ -19,6 +19,6 @@ We will use Arduino IDE for writing and uploading code to dev board. Please foll
 
 4. install driver for NodeMCU for Windows, or Mac OS
 
-# Part 2 - IoT in Action
+## Part 2 - IoT in Action
 
 
