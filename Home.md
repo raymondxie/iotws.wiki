@@ -27,16 +27,25 @@ We will use Arduino IDE for writing and uploading code to dev board. Please foll
 ## Part 2 - IoT in Action
 Now that you have development environment properly setup with the hardware board on hands, let's start!
 
-1. Blink test
-
+#### Blink test ####
 This is equivalent to the "Hello World" program when you are learning a new language.
 Refer [this link](https://github.com/raymondxie/iotws/wiki/Blink-Test) for source code, and more details.
 
-2. Play a tune
+#### Play a tune ####
+Demonstrate that IoT device NodeMCU interacts with services on the Internet. Refer [wiring diagram](https://github.com/raymondxie/iotws/wiki/Wiring-Diagram) for how to hook up the device and parts. 
 
-Demonstrate that IoT device NodeMCU interacts with services on the Internet. Refer for source code and more details.
+You can get the [https://raw.githubusercontent.com/raymondxie/iotws/master/iotws_mqtt.ino](source code) here.
+Please note, you need to modify the code by supplying necessary connection parameters for WiFi network and MQTT broker. Check the parameter values with your instructor.
 
-3. Send a message to IoT Cloud Service
+The example let you press a button, the event is sent to MQTT broker in the Cloud,  and NodeMCU board is also listening to that channel for input, essentially the information just come right back to the board. Based on the button press count (even / odd count), the board plays a different tune for you.
 
-Send a message into Oracle IoT Cloud Service (IoTCS) by press of a button. Refer for source code and more details.
+Have fun playing the tunes!
+
+#### Send a message to IoT Cloud Service ####
+Send a message into Oracle IoT Cloud Service (IoTCS) by press of a button. Refer [wiring diagram](https://github.com/raymondxie/iotws/wiki/Wiring-Diagram) for how to hook up the device and parts.
+
+You can get the [source code](https://raw.githubusercontent.com/raymondxie/iotws/master/iotws_iotcs.ino) here.
+Please note, you need modify the code by supplying necessary connection parameters for WiFi network and MQTT broker. Check the parameter values with your instructor. Also put into your name to indicate it is your message.
+
+This sample let you press a button, and a message along with your name is sent to MQTT broker. There is a Raspberry Pi listening to inputs to that particular MQTT channel. The Raspberry Pi acts as a gateway to IoTCS, and relays the message to it. You can then verify your message with your name in the IoTCS console.
 
