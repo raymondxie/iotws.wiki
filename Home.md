@@ -27,11 +27,16 @@ We will use Arduino IDE for writing and uploading code to dev board. Please foll
 ## Part 2 - IoT in Action
 Now that you have development environment properly setup with the hardware board on hands, let's start!
 
-#### Blink test ####
+### Blink test ###
 This is equivalent to the "Hello World" program when you are learning a new language.
 Refer [this link](https://github.com/raymondxie/iotws/wiki/Blink-Test) for source code, and more details.
 
-#### Play a tune ####
+#### NOTE! #####
+The next two tests utilize MQTT (Messaging Queue Telemetry Transport), so we need install MQTT library into Arduino IDE, so our sample code can work with MQTT.
+
+Go to [MQTT Library page](https://github.com/Imroy/pubsubclient), and download as a .zip file, extract it to Arduino User Library directory, which is usually **~/Documents/Arduino/libraries/** on Mac OSX, and **My Documents\Arduino\libraries\** on Windows.
+
+### Play a tune ###
 Demonstrate that IoT device NodeMCU interacts with services on the Internet. Refer [wiring diagram](https://github.com/raymondxie/iotws/wiki/Wiring-Diagram) for how to hook up the device and parts. 
 
 You can get the [https://raw.githubusercontent.com/raymondxie/iotws/master/iotws_mqtt.ino](source code) here.
@@ -41,7 +46,7 @@ The example let you press a button, the event is sent to MQTT broker in the Clou
 
 Have fun playing the tunes!
 
-#### Send a message to IoT Cloud Service ####
+### Send to IoTCS ###
 Send a message into Oracle IoT Cloud Service (IoTCS) by press of a button. Refer [wiring diagram](https://github.com/raymondxie/iotws/wiki/Wiring-Diagram) for how to hook up the device and parts.
 
 You can get the [source code](https://raw.githubusercontent.com/raymondxie/iotws/master/iotws_iotcs.ino) here.
