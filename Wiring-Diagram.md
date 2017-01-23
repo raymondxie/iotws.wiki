@@ -4,7 +4,7 @@ The following diagrams help you wire the NodeMCU board with parts, to work with 
 
 The pin connection: Button(GND, D2), and Piezo buzzer (GND, D6).
 
-Note: for the button, you just pull two legs from one side and straighten out, so you can connect to the jumper wire.
+Note: for the button, you just pull two legs from one side and straighten them out, so you can connect them with the jumper wire to GND and D2 pins.
 
 And here is an example of actual wiring
 
