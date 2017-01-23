@@ -1,4 +1,4 @@
-# Introduction
+# IoT Workshop Wiki Page
 
 Internet of Things (IoT) has gained some traction and expected to grow significantly in the coming years. At Oracle Code 2017 events, this IoT Workshop provides an opportunity for you to get a hands-on experience on the topic, and hope it open the door for you to this wonderful IoT world. Have fun!
 
