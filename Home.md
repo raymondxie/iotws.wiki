@@ -17,7 +17,7 @@ We will use Arduino IDE for writing and uploading code to dev board. Please foll
 
 3. enable NodeMCU board support in Arduino IDE, [see details](https://github.com/raymondxie/iotws/wiki/Enable-NodeMCU);
 
-4. install driver for NodeMCU for Windows, or Mac OS
+4. download and install driver for NodeMCU for [Windows](https://www.silabs.com/Support%20Documents/Software/CP210x_Windows_Drivers.zip), [Mac OSX](https://www.silabs.com/Support%20Documents/Software/Mac_OSX_VCP_Driver.zip), [Linux 3.x](https://www.silabs.com/Support%20Documents/Software/Linux_3.x.x_VCP_Driver_Source.zip) or [Linux 2.6.x](https://www.silabs.com/Support%20Documents/Software/Linux_2.6.x_VCP_Driver_Source.zip)
 
 ## Part 2 - IoT in Action
 
