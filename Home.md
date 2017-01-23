@@ -25,5 +25,9 @@ We will use Arduino IDE for writing and uploading code to dev board. Please foll
 4. download and install driver for NodeMCU for [Windows](https://www.silabs.com/Support%20Documents/Software/CP210x_Windows_Drivers.zip), [Mac OSX](https://www.silabs.com/Support%20Documents/Software/Mac_OSX_VCP_Driver.zip), [Linux 3.x](https://www.silabs.com/Support%20Documents/Software/Linux_3.x.x_VCP_Driver_Source.zip) or [Linux 2.6.x](https://www.silabs.com/Support%20Documents/Software/Linux_2.6.x_VCP_Driver_Source.zip)
 
 ## Part 2 - IoT in Action
+Now that you have development environment properly setup with the hardware board on hands, let's start!
 
+1. Blink test
+This is equivalent to the "Hello World" program when you are learning a new language.
+Refer this link for more details.
 
