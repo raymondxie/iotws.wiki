@@ -1,0 +1,1 @@
+Enabling NodeMCU board support in Arduino IDE
