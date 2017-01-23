@@ -11,9 +11,9 @@ If you have played with Arduino board before, please still go over Part 1 quickl
 # Part 1 - Environment Setup
 We will use Arduino IDE for writing and uploading code to dev board. Please follow the steps to prepare your development environment:
 
-1. download Arduino IDE software from [https://www.arduino.cc/en/Main/Software](https://www.arduino.cc/en/Main/Software)
+1. Download Arduino IDE software from [https://www.arduino.cc/en/Main/Software](https://www.arduino.cc/en/Main/Software). Please choose the correct platform for your computer. 
 
-2. install Arduino IDE on your laptop machine; <a href="https://www.arduino.cc/en/Guide/HomePage" target="_blank">Installation guide</a>
+2. install Arduino IDE on your computer, based on platform:  [Windows](https://www.arduino.cc/en/Guide/Windows), [Mac OSX](https://www.arduino.cc/en/Guide/MacOSX), or [Linux](https://www.arduino.cc/en/Guide/Linux).
 
 3. setup Arduino IDE to support NodeMCU board;
 
