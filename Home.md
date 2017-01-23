@@ -32,3 +32,11 @@ Now that you have development environment properly setup with the hardware board
 This is equivalent to the "Hello World" program when you are learning a new language.
 Refer [this link](https://github.com/raymondxie/iotws/wiki/Blink-Test) for source code, and more details.
 
+2. Play a tune
+
+Demonstrate that IoT device NodeMCU interacts with services on the Internet. Refer for source code and more details.
+
+3. Send a message to IoT Cloud Service
+
+Send a message into Oracle IoT Cloud Service (IoTCS) by press of a button. Refer for source code and more details.
+
