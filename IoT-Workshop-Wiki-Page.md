@@ -11,7 +11,7 @@ If you have played with Arduino board before, please still go over Part 1 quickl
 # Part 1 - Environment Setup
 We will use Arduino IDE for writing and uploading code to dev board. Please follow the steps to prepare your development environment:
 
-1. download Arduino IDE software from [https://www.arduino.cc/en/Main/Software](https://www.arduino.cc/en/Main/Software)
+1. download Arduino IDE software from <a href="https://www.arduino.cc/en/Main/Software" target="_blank">https://www.arduino.cc/en/Main/Software</a>
 
 2. install Arduino IDE on your laptop machine;
 
