@@ -6,7 +6,8 @@ We assume the audience of this workshop are software developers with no prior ex
 
 If you have played with Arduino board before, please still go over Part 1 quickly to ensure you have everything needed for this Workshop.
 
-
+When you attend the workshop, you will receive an IoT packet containing these parts:
+![IoT board and parts](https://i1.wp.com/theappslab.com/wp-content/uploads/2016/09/IMG_8798.jpg)
 
 ## Part 1 - Environment Setup
 We will use Arduino IDE for writing and uploading code to dev board. Please follow the steps to prepare your development environment:
