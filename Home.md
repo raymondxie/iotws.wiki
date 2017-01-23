@@ -28,6 +28,7 @@ We will use Arduino IDE for writing and uploading code to dev board. Please foll
 Now that you have development environment properly setup with the hardware board on hands, let's start!
 
 1. Blink test
+
 This is equivalent to the "Hello World" program when you are learning a new language.
-Refer this link for more details.
+Refer [this link](https://github.com/raymondxie/iotws/wiki/Blink-Test) for source code, and more details.
 
