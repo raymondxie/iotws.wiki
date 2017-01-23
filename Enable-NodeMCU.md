@@ -14,7 +14,7 @@ By now, you should have Arduino IDE software installed on your computer.
 
 ![](https://i0.wp.com/theappslab.com/wp-content/uploads/2016/09/boardinstall.jpg)
 
-4. Restart Arduino IDE and go to **Tools -> Board**, and select “NodeMCU 1.0” board.
+4. Restart Arduino IDE and go to **Tools -> Board**, and select _NodeMCU 1.0(ESP-12E module)_ board.
 Also set up corresponding parameters on CPU Frequency, Flash Size, etc, referencing to this screenshot.
 
 ![](https://i1.wp.com/theappslab.com/wp-content/uploads/2016/09/chooseboard.jpg)
