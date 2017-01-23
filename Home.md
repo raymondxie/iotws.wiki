@@ -34,7 +34,7 @@ Refer [this link](https://github.com/raymondxie/iotws/wiki/Blink-Test) for sourc
 #### NOTE! #####
 The next two tests utilize MQTT (Messaging Queue Telemetry Transport), so we need install MQTT library into Arduino IDE, so our sample code can work with MQTT.
 
-Go to [MQTT Library page](https://github.com/Imroy/pubsubclient), and download as a .zip file, extract it to Arduino User Library directory, which is usually **~/Documents/Arduino/libraries/** on Mac OSX, and **My Documents\Arduino\libraries\** on Windows.
+Go to [MQTT Library page](https://github.com/Imroy/pubsubclient), and download as a .zip file, extract it to Arduino User Library directory, which is usually **~/Documents/Arduino/libraries/** on Mac OSX, and **My Documents\Arduino\libraries\** on Windows. After that, restart Arduino IDE.
 
 ### Play a tune ###
 Demonstrate that IoT device NodeMCU interacts with services on the Internet. Refer [wiring diagram](https://github.com/raymondxie/iotws/wiki/Wiring-Diagram) for how to hook up the device and parts. 
