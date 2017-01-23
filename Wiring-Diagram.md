@@ -1,0 +1,12 @@
+The following diagrams help you wire the NodeMCU board with parts, to work with both examples of **Play a Tune** and **Send to IoTCS**.
+
+![Wiring Diagram](https://i0.wp.com/theappslab.com/wp-content/uploads/2016/09/wiring1-1.jpg)
+
+The pin connection:
+
+Button: GND, D2
+Buzz:   GND, D6
+
+And here is an example of actual wiring
+
+![Actual wiring](https://i1.wp.com/theappslab.com/wp-content/uploads/2016/09/wiring3.jpg)
