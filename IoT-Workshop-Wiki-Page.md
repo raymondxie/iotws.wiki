@@ -9,7 +9,11 @@ If you have played with Arduino board before, please still go over Part 1 quickl
 
 
 # Part 1 - Environment Setup
-
+We will use Arduino IDE for writing and uploading code to dev board. So you will need:
+1. download Arduino IDE software;
+2. install Arduino IDE on your laptop machine;
+3. setup Arduino IDE to support NodeMCU board;
+4. install driver for NodeMCU for Windows, or Mac OS
 
 # Part 2 - IoT in Action
 
