@@ -15,7 +15,7 @@ We will use Arduino IDE for writing and uploading code to dev board. Please foll
 
 2. install Arduino IDE on your computer, based on platform:  [Windows](https://www.arduino.cc/en/Guide/Windows), [Mac OSX](https://www.arduino.cc/en/Guide/MacOSX), or [Linux](https://www.arduino.cc/en/Guide/Linux).
 
-3. setup Arduino IDE to support NodeMCU board;
+3. enable NodeMCU board support in Arduino IDE;
 
 4. install driver for NodeMCU for Windows, or Mac OS
 
