@@ -39,7 +39,7 @@ Go to [MQTT Library page](https://github.com/Imroy/pubsubclient), and download a
 ### Play a tune ###
 Demonstrate that IoT device NodeMCU interacts with services on the Internet. Refer [wiring diagram](https://github.com/raymondxie/iotws/wiki/Wiring-Diagram) for how to hook up the device and parts. 
 
-You can get the [https://raw.githubusercontent.com/raymondxie/iotws/master/iotws_mqtt.ino](source code) here.
+You can get the [source code](https://raw.githubusercontent.com/raymondxie/iotws/master/iotws_mqtt.ino) here.
 Please note, you need to modify the code by supplying necessary connection parameters for WiFi network and MQTT broker. Check the parameter values with your instructor.
 
 The example let you press a button, the event is sent to MQTT broker in the Cloud,  and NodeMCU board is also listening to that channel for input, essentially the information just come right back to the board. Based on the button press count (even / odd count), the board plays a different tune for you.
@@ -52,5 +52,5 @@ Send a message into Oracle IoT Cloud Service (IoTCS) by press of a button. Refer
 You can get the [source code](https://raw.githubusercontent.com/raymondxie/iotws/master/iotws_iotcs.ino) here.
 Please note, you need modify the code by supplying necessary connection parameters for WiFi network and MQTT broker. Check the parameter values with your instructor. Also put into your name to indicate it is your message.
 
-This sample let you press a button, and a message along with your name is sent to MQTT broker. There is a Raspberry Pi listening to inputs to that particular MQTT channel. The Raspberry Pi acts as a gateway to IoTCS, and relays the message to it. You can then verify your message with your name in the IoTCS console.
+This sample let you press a button, and a message along with your name is sent to MQTT broker. There is a Raspberry Pi listening to inputs to that particular MQTT channel. The Raspberry Pi acts as a gateway to IoTCS, and relays the message to it. You can then verify your message with your name in the IoTCS Web Console.
 
