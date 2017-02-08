@@ -46,6 +46,8 @@ The example let you press a button, the event is sent to MQTT broker in the Clou
 
 Have fun playing the tunes!
 
+**Bonus Point**: Try to understand the source code and how the tune is composed, then modify it to make your own tune.
+
 ### Send to IoTCS ###
 Send a message into Oracle IoT Cloud Service (IoTCS) by press of a button. Refer [wiring diagram](https://github.com/raymondxie/iotws/wiki/Wiring-Diagram) for how to hook up the device and parts.
 
