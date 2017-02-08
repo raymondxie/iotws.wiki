@@ -11,3 +11,6 @@ It is particularly important to select the correct port, and it should be someth
 Now click the **Upload icon**, the right arrow icon on the top left of Arduino IDE, and observe that the sample code is loaded onto board. Once completed loading, the on-board Red LED should blink once per second.
 
 Good job, you've sent out **Hello world** message to IoT world!
+
+Bonus point: you can hook up the LED in the kit to another pin, and modify the sketch code to blink your own LED at that pin. Here is ![a reference image on the wiring of LED](https://i1.wp.com/theappslab.com/wp-content/uploads/2016/09/blinkLED.jpg).
+
