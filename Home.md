@@ -26,7 +26,6 @@ We will use Arduino IDE for writing and uploading code to dev board. Please foll
 
 5. Download PubSubClient library
 Experiment 2 and 3 utilize MQTT (Messaging Queue Telemetry Transport), so we need install MQTT library into Arduino IDE, so our sample code can work with MQTT.
-
 Go to [MQTT Library page](https://github.com/Imroy/pubsubclient), and download as a .zip file, extract it to Arduino User Library directory, which is usually **~/Documents/Arduino/libraries/** on Mac OSX, and **My Documents\Arduino\libraries\** on Windows. After that, restart Arduino IDE.
 
 
