@@ -24,17 +24,18 @@ We will use Arduino IDE for writing and uploading code to dev board. Please foll
 
 4. download and install driver for NodeMCU for [Windows](https://www.silabs.com/Support%20Documents/Software/CP210x_Windows_Drivers.zip), [Mac OSX](https://www.silabs.com/Support%20Documents/Software/Mac_OSX_VCP_Driver.zip), [Linux 3.x](https://www.silabs.com/Support%20Documents/Software/Linux_3.x.x_VCP_Driver_Source.zip) or [Linux 2.6.x](https://www.silabs.com/Support%20Documents/Software/Linux_2.6.x_VCP_Driver_Source.zip)
 
+5. Download PubSubClient library
+Experiment 2 and 3 utilize MQTT (Messaging Queue Telemetry Transport), so we need install MQTT library into Arduino IDE, so our sample code can work with MQTT.
+
+Go to [MQTT Library page](https://github.com/Imroy/pubsubclient), and download as a .zip file, extract it to Arduino User Library directory, which is usually **~/Documents/Arduino/libraries/** on Mac OSX, and **My Documents\Arduino\libraries\** on Windows. After that, restart Arduino IDE.
+
+
 ## Part 2 - IoT in Action
 Now that you have development environment properly setup with the hardware board on hands, let's start!
 
 ### Experiment 1 - Blink test ###
 This is equivalent to the "Hello World" program when you are learning a new language.
 Refer [this link](https://github.com/raymondxie/iotws/wiki/Blink-Test) for source code, and more details.
-
-#### NOTE! #####
-The next two tests utilize MQTT (Messaging Queue Telemetry Transport), so we need install MQTT library into Arduino IDE, so our sample code can work with MQTT.
-
-Go to [MQTT Library page](https://github.com/Imroy/pubsubclient), and download as a .zip file, extract it to Arduino User Library directory, which is usually **~/Documents/Arduino/libraries/** on Mac OSX, and **My Documents\Arduino\libraries\** on Windows. After that, restart Arduino IDE.
 
 ### Experiment 2 - Play a tune ###
 Demonstrate that IoT device NodeMCU interacts with services on the Internet. Refer [wiring diagram](https://github.com/raymondxie/iotws/wiki/Wiring-Diagram) for how to hook up the device and parts. 
