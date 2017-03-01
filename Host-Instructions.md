@@ -1,9 +1,11 @@
 # Router
 AP: oc-iotws / IoTWorkshop
+
 IP range: 192.168.20.x
 
 # Raspberry Pi
 wired to router: 192.168.20.251
+
 wifi (for backup purpose): 192.168.20.250
 
 # IoTCS 
