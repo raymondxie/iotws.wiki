@@ -10,7 +10,9 @@ IP range: 192.168.20.x
 # Raspberry Pi
 wired to router: 192.168.20.251
 
-wifi (for backup purpose): 192.168.20.250
+wifi (for backup purpose): 192.168.20.250. 
+If using "wifi" option, participants need to change the MQTT host in the sample code.
+
 
 # IoTCS 
 iotcs instance: 
