@@ -27,9 +27,11 @@ The Raspberry Pi is also configured to get WiFi connection from the "oc-iotws" w
 After you have started up Raspberry Pi, wait for about 30-60 seconds, as there is some setup to start IoTCS client application automatically after some time delay. Then you should log in IoTCS instance and go to "Messages" page, check "Refresh every 5 seconds", and observe the message refresh.  Turn the "rotary angle switch" on the GovePi, and you should see the "angle" reading changes.  This step is a quick test, to ensure Raspberry Pi has proper Internet connection, and the IoTCS client application has started up properly to work with IoTCS instance.
 
 If you do not see the "angle" value being updated in IoTCS instance, please log in to Raspberry Pi by:
+
     `ssh pi@192.168.20.251`  (password will be given to you if you are a host instructor)
 
 and restart the Raspberry Pi by:
+
     `sudo reboot`
 
 Sometimes, IoTCS client application starts too early before the router actually gains Internet access. That will lead to client application in a "bad" state. After you verify Raspberry Pi has Internet access by pinging a public website, a reboot of Raspberry Pi would resolve the issue.
@@ -40,7 +42,7 @@ Raspberry Pi is a computer, and you don't shut down computer by just pulling the
 
 To shutdown Raspberry Pi, log in (ssh pi@192.168.20.251), and issue this command:
 
-    `sudo shutdown -h 0`
+    sudo shutdown -h 0
 
 then wait for about 15-20 seconds, and you can pull the power cord.
 
