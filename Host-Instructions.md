@@ -1,22 +1,50 @@
+**This page is intended for host instructors**
+
+If you are a designated host instructor for Oracle Code event for a particular city, please contact Raymond Xie at yuhua.xie@oracle.com. I will give you some security credentials to access various components, and add you in the IoTCS instance.
+
 ## Note
 The router and Raspberry Pi have been pre-configured to specific setup to work together. Also during participant's exercises, the sample code has the proper wifi and mqtt credentials, so it should just work.
+
 If there are any issues that you need to re-configure router or Raspberry Pi, please contact Raymond Xie at yuhua.xie@oracle.com.
 
-# Router
-AP: oc-iotws / IoTWorkshop
+## Router
+The first thing is to connect conference network connection wire to the router, start up the router, and wait for its AP network "oc-iotws" to be available.
+    AP: oc-iotws / IoTWorkshop
+    IP range: 192.168.20.x
 
-IP range: 192.168.20.x
+Then you can connect your computer to the WiFi network, with "IoTWorkshop" as the WiFi password.
+Once you are on "oc-iotws" wifi network, please check you have Internet access by going to a public website. You should have direct Internet access, without any hotel or conference splash page asking for another credential.
 
-# Raspberry Pi
-wired to router: 192.168.20.251
+If there is any security setup blocking your computer to have direct access to Internet, raise the issue to conference organization to bypass such security setup.  
 
-wifi (for backup purpose): 192.168.20.250. 
-If using "wifi" option, participants need to change the MQTT host in the sample code.
+## Raspberry Pi
+The Raspberry Pi should be connected to router over an Ethernet to ensure reliable network connection.
+Once wired to router, the Raspberry Pi should get a fixed IP address: **192.168.20.251**. The Router is configured to reserve that IP address for the Raspberry Pi.
 
+The Raspberry Pi is also configured to get WiFi connection from the "oc-iotws" with fixed IP address at **192.168.20.250**. This is for backup purpose (e.g. you've lost the Ethernet cable connecting Raspberry Pi to router). If using "wifi" option, participants need to change the MQTT host in the sample code to 192.168.20.250.
 
-# IoTCS 
+After you have started up Raspberry Pi, wait for about 30-60 seconds, as there is some setup to start IoTCS client application automatically after some time delay. Then you should log in IoTCS instance and go to "Messages" page, check "Refresh every 5 seconds", and observe the message refresh.  Turn the "rotary angle switch" on the GovePi, and you should see the "angle" reading changes.  This step is a quick test, to ensure Raspberry Pi has proper Internet connection, and the IoTCS client application has started up properly to work with IoTCS instance.
+
+If you do not see the "angle" value being updated in IoTCS instance, please log in to Raspberry Pi by:
+    ssh pi@192.168.20.251  (password will be given to you if you are a host instructor)
+and restart the Raspberry Pi by:
+    sudo reboot
+
+Sometimes, IoTCS client application starts too early before the router actually gains Internet access. That will lead to client application in a "bad" state. After you verify Raspberry Pi has Internet access by pinging a public website, a reboot of Raspberry Pi would resolve the issue.
+
+**To properly shutdown Raspberry Pi**
+Raspberry Pi is a computer, and you don't shut down computer by just pulling the power plug. If Raspberry Pi is not shut down properly, the SD card could be corrupted which leads to problem in its future tours.
+
+To shutdown Raspberry Pi, log in (ssh pi@192.168.20.251), and issue this command:
+    sudo shutdown -h 0
+
+then wait for about 15-20 seconds, and you can pull the power cord.
+
+## IoTCS
+You must contact Raymond Xie at yuhua.xie@oracle.com, before the event, to add you in the IoTCS system, so that you can show the messages in IoTCS instance to participants.
+
 iotcs instance: 
-https://iottrial6498-usoraclecodertrial67023.iot.us.oraclecloud.com/ui/
+    https://iottrial6498-usoraclecodertrial67023.iot.us.oraclecloud.com/ui/
 
 Identity Domain: usoraclecodertrial67023
 
@@ -26,7 +54,7 @@ You can go to message page directly:
 
 https://iottrial6498-usoraclecodertrial67023.iot.us.oraclecloud.com/ui/?root=applicationID&applicationID=AAAAAATQOLYA-AE&applicationPageAAAAAATQOLYA-AE=app_dataAndExplorations&app_dataAndExplorations=appMessages
 
-# Pac-Man on a String
+## Pac-Man on a String
 score board:  https://apex.oracle.com/pls/apex/f?p=pacman
 
 when a game is over, input player name, and click "Save Game Score" button (it is important to click the button, not just an Enter).
