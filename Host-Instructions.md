@@ -9,6 +9,7 @@ If there are any issues that you need to re-configure router or Raspberry Pi, pl
 
 ## Router
 The first thing is to connect conference network connection wire to the router, start up the router, and wait for its AP network "oc-iotws" to be available.
+
 `    AP: oc-iotws / IoTWorkshop`
     `IP range: 192.168.20.x`
 
@@ -27,8 +28,9 @@ After you have started up Raspberry Pi, wait for about 30-60 seconds, as there i
 
 If you do not see the "angle" value being updated in IoTCS instance, please log in to Raspberry Pi by:
     `ssh pi@192.168.20.251`  (password will be given to you if you are a host instructor)
+
 and restart the Raspberry Pi by:
-    sudo reboot
+    `sudo reboot`
 
 Sometimes, IoTCS client application starts too early before the router actually gains Internet access. That will lead to client application in a "bad" state. After you verify Raspberry Pi has Internet access by pinging a public website, a reboot of Raspberry Pi would resolve the issue.
 
@@ -37,6 +39,7 @@ Sometimes, IoTCS client application starts too early before the router actually 
 Raspberry Pi is a computer, and you don't shut down computer by just pulling the power plug. If Raspberry Pi is not shut down properly, the SD card could be corrupted which leads to problem in its future tours.
 
 To shutdown Raspberry Pi, log in (ssh pi@192.168.20.251), and issue this command:
+
     `sudo shutdown -h 0`
 
 then wait for about 15-20 seconds, and you can pull the power cord.
