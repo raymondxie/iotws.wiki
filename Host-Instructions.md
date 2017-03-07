@@ -18,6 +18,13 @@ Once you are on "oc-iotws" wifi network, please check you have Internet access b
 
 If there is any security setup blocking your computer to have direct access to Internet, raise the issue to conference organization to bypass such security setup.  
 
+## Switch
+Connect the Switch to conference network drop, and connect your computer using Ethernet cable to the Switch. Make sure your computer can go to Internet without any security block.
+
+This Switch will be used by Pac-Man on a String game box to send game events and scores to Oracle backend, as well as a computer to show the Scoreboard/Leaderboard. There is no way for the game box to bypass security check, so please make sure you have direct Internet access from the Switch, without any splash page asking for passcode, etc.
+
+Your computer is recommended to connect to Switch through Ethernet cable too, to ensure that it has good connection to Internet. The Scoreboard page showing on your computer, https://apex.oracle.com/pls/apex/f?p=pacman, has logic to receive game events and scores from Internet, so it is important to have a reliable Internet connection.
+
 ## Raspberry Pi
 The Raspberry Pi should be connected to router over an Ethernet to ensure reliable network connection.
 Once wired to router, the Raspberry Pi should get a fixed IP address: **192.168.20.251**. The Router is configured to reserve that IP address for the Raspberry Pi.
