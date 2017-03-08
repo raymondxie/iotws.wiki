@@ -2,6 +2,13 @@
 
 If you are a designated host instructor for Oracle Code event for a particular city, please contact Raymond Xie at yuhua.xie@oracle.com. I will give you some security credentials to access various components, and add you in the IoTCS instance.
 
+## Video recordings
+We have recorded a video explaining the actual details of IoT Workshop session. Please check it out here:
+[IoT Workshop session](https://youtu.be/8DLkhm8qAaE)
+
+We also made a video about the Pac-Man on a String game, explaining how you play the game, as well as how the game was built:
+[Pac-Man on a String](https://youtu.be/iVaPkm7NdwQ)
+
 ## Note
 The router and Raspberry Pi have been pre-configured to specific setup to work together. Also during participant's exercises, the sample code has the proper wifi and mqtt credentials, so it should just work.
 
