@@ -68,7 +68,7 @@ iotcs instance:
 
 Identity Domain: usoraclecodertrial67023
 
-use your Oracle SSO to login  (please contact Raymond at yuhua.xie@oracle.com to add your email for your access)
+Note: please contact Raymond at yuhua.xie@oracle.com to add your email for your access
 
 You can go to message page directly:
 
