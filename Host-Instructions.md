@@ -12,6 +12,7 @@ We also made a video about the Pac-Man on a String game, explaining how you play
 As a host, you need to setup the equipment before you start the IoT Workshop session, or have the Pac-Man game ready for play. Here are the videos showing how to setup system and verify the setup is ready:
 
 [IoT Workshop setup](https://youtu.be/nIsMFwguG7s)
+
 [Pac-Man on a String game setup](https://youtu.be/GSO547giA24)
 
 ## Note
