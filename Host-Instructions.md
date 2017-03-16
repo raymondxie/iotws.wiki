@@ -2,6 +2,9 @@
 
 If you are a designated host instructor for Oracle Code event for a particular city, please contact Raymond Xie at yuhua.xie@oracle.com. I will give you some security credentials to access various components, and add you in the IoTCS instance.
 
+## Laptops
+During each event, we will need one laptop for showing IoTCS console for IoTWorkshop, and another laptop for displaying Score Board for Pac-Man on a String game.
+
 ## Video recordings
 We have recorded a video explaining the actual details of IoT Workshop session. Please check it out here:
 [IoT Workshop session](https://youtu.be/8DLkhm8qAaE)
