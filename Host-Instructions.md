@@ -86,6 +86,9 @@ https://iottrial6498-usoraclecodertrial67023.iot.us.oraclecloud.com/ui/?root=app
 ## Pac-Man on a String
 score board:  https://apex.oracle.com/pls/apex/f?p=pacman
 
-when a game is over, input player name, and click "Save Game Score" button (it is important to click the button, not just an Enter).
+Press the button on the game box to start the game. The game lasts for about 50 seconds, and the LED turns to rainbow color to signify the end of a game.
 
+When a game is over, input player name, and click "Save Game Score" button (it is important to click the button, not just an Enter).
+
+If the game box is left idle for 20 seconds, it starts to play by itself, in an auto-play mode. You can press the button to wake it up for human to control it and play.
 
