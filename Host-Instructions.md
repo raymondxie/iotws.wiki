@@ -88,10 +88,10 @@ score board:  https://apex.oracle.com/pls/apex/f?p=pacman
 
 After you get to the ScoreBoard / LeaderBoard page, please select your city on the dropdown list, to start recording games played in your city.
 
-Press the button on the game box to start the game. The game lasts for about 50 seconds, and the LED turns to rainbow color to signify the end of a game.
+Press the button on the game box to start the game. The game lasts for about 50 seconds, and the LED turns to rainbow color to indicate the end of a game.
 
-When a game is over, input player name, and click "Save Game Score" button. **Note**: it is important to click the button, not just an Enter; also you have 15 seconds to save the score, Pac-man will kick in auto-play mode after 15 seconds and you lose your score!
+When a game is over, an input box and a button will appear on score board. Please input player name, and click "Save Game Score" button. 
 
-If the game box is left idle for 20 seconds, it starts to play by itself, in an auto-play mode. 
+**Note**: it is important to click the button, not just an Enter key. Also you have got only 15 seconds to save the score, Pac-man will kick in auto-play mode after 15 seconds and you lose your score!
 
-You can press the button to wake it up for a player to start game, and control the movement.
+Press the button on the game box to wake it up from auto-play mode, so a player can start game and take over the control of game movement.
