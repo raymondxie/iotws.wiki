@@ -90,7 +90,7 @@ After you get to the ScoreBoard / LeaderBoard page, please select your city on t
 
 Press the button on the game box to start the game. The game lasts for about 50 seconds, and the LED turns to rainbow color to signify the end of a game.
 
-When a game is over, input player name, and click "Save Game Score" button (it is important to click the button, not just an Enter).
+When a game is over, input player name, and click "Save Game Score" button. **Note**: it is important to click the button, not just an Enter; also you have 15 seconds to save the score, Pac-man will kick in auto-play mode after 15 seconds and you lose your score!
 
 If the game box is left idle for 20 seconds, it starts to play by itself, in an auto-play mode. 
 
