@@ -73,15 +73,16 @@ then wait for about 15-20 seconds, and you can pull the power cord.
 You must contact Raymond Xie at yuhua.xie@oracle.com, before the event, to add you in the IoTCS system, so that you can show the messages in IoTCS instance to participants.
 
 iotcs instance: 
-    https://iottrial6498-usoraclecodertrial67023.iot.us.oraclecloud.com/ui/
 
-Identity Domain: usoraclecodertrial67023
+    https://iottrial3227-usoraclecodeetrial57565.iot.us.oraclecloud.com/ui/
+
+Identity Domain: usoraclecodeetrial57565
 
 Note: please contact Raymond at yuhua.xie@oracle.com to add your email for your access
 
 You can go to message page directly:
 
-https://iottrial6498-usoraclecodertrial67023.iot.us.oraclecloud.com/ui/?root=applicationID&applicationID=AAAAAATQOLYA-AE&applicationPageAAAAAATQOLYA-AE=app_dataAndExplorations&app_dataAndExplorations=appMessages
+https://iottrial3227-usoraclecodeetrial57565.iot.us.oraclecloud.com/ui/?root=applicationID&applicationID=AAAAAATQOLYA-AE&applicationPageAAAAAATQOLYA-AE=app_dataAndExplorations&app_dataAndExplorations=appMessages
 
 ## Pac-Man on a String
 score board:  https://apex.oracle.com/pls/apex/f?p=pacman
