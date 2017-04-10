@@ -9,6 +9,8 @@ If you have played with Arduino board before, please still go over Part 1 quickl
 When you attend the workshop, you will receive an IoT packet containing these parts:
 ![IoT board and parts](https://i1.wp.com/theappslab.com/wp-content/uploads/2016/09/IMG_8798.jpg)
 
+Note: the IoT packet also contains a USB thumb drive which has various documentation and source code. Since there are some changes after we prepared the USB thumb drive, some information may be outdated. Please use all example source code referenced by links below instead of the copy on the USB thumb drive. Everything referenced by this page has the latest version of content.
+
 During the workshop, you will upload different [sketch code](https://github.com/raymondxie/iotws) onto the board, and test light, button, play a tune, and send a message into Oracle IoT Cloud Service. This is the diagram on how the things (or Internet of Things) in this workshop are connected together.
 ![IoTWorkshop Flow Diagram](https://i0.wp.com/theappslab.com/wp-content/uploads/2016/09/iotws_diagram-1.jpg)
 
