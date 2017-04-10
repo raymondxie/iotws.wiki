@@ -73,8 +73,7 @@ then wait for about 15-20 seconds, and you can pull the power cord.
 You must contact Raymond Xie at yuhua.xie@oracle.com, before the event, to add you in the IoTCS system, so that you can show the messages in IoTCS instance to participants.
 
 iotcs instance: 
-
-    https://iottrial3227-usoraclecodeetrial57565.iot.us.oraclecloud.com/ui/
+https://iottrial3227-usoraclecodeetrial57565.iot.us.oraclecloud.com/ui/
 
 Identity Domain: usoraclecodeetrial57565
 
