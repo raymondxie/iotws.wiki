@@ -51,9 +51,9 @@ The Raspberry Pi is also configured to get WiFi connection from the "oc-iotws" w
 For all the events after April 15, we have a new IoTCS instance as the previous instance used for earlier events has expired. Since the Raspberry Pi was provisioned to work with the old IoTCS instance, you need to do this step to update the Raspberry Pi with new provision to work with the new IoTCS instance.
 
     Login Raspberry Pi by:    ssh pi@192.168.20.251
-    Change directory to:    cd iot-workshop
-    Update content by:      git pull
-    Restart Raspberry Pi by:   sudo reboot
+    Change directory to:      cd iot-workshop
+    Update content by:        git pull
+    Restart Raspberry Pi by:  sudo reboot
 
 After you have started up Raspberry Pi, wait for about 30-60 seconds, as there is some setup to start IoTCS client application automatically after some time delay. Then you should log in IoTCS instance and go to "Messages" page, check "Refresh every 5 seconds", and observe the message refresh.  Turn the "rotary angle switch" on the GrovePi, and you should see the "angle" reading changes.  This step is a quick test, to ensure Raspberry Pi has proper Internet connection, and the IoTCS client application has started up properly to work with IoTCS instance.
 
