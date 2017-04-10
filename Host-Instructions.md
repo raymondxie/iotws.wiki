@@ -23,7 +23,7 @@ The router and Raspberry Pi have been pre-configured to specific setup to work t
 
 If there are any issues that you need to re-configure router or Raspberry Pi, please contact Raymond Xie at yuhua.xie@oracle.com.
 
-## Router
+## Network Router
 The first thing is to connect conference network connection wire to the router, start up the router, and wait for its AP network "oc-iotws" to be available.
 
     AP: oc-iotws / IoTWorkshop
@@ -34,7 +34,7 @@ Once you are on "oc-iotws" wifi network, please check you have Internet access b
 
 If there is any security setup blocking your computer to have direct access to Internet, raise the issue to conference organization to bypass such security setup.  
 
-## Switch
+## Network Switch
 Connect the Switch to conference network drop, and connect your computer using Ethernet cable to the Switch. Make sure your computer can go to Internet without any security block.
 
 This Switch will be used by Pac-Man on a String game box to send game events and scores to Oracle backend, as well as a computer to show the Scoreboard/Leaderboard. There is no way for the game box to bypass security check, so please make sure you have direct Internet access from the Switch, without any splash page asking for passcode, etc.
@@ -46,6 +46,14 @@ The Raspberry Pi should be connected to router over an Ethernet to ensure reliab
 Once wired to router, the Raspberry Pi should get a fixed IP address: **192.168.20.251**. The Router is configured to reserve that IP address for the Raspberry Pi.
 
 The Raspberry Pi is also configured to get WiFi connection from the "oc-iotws" with fixed IP address at **192.168.20.250**. This is for backup purpose (e.g. you've lost the Ethernet cable connecting Raspberry Pi to router). If using "wifi" option, participants need to change the MQTT host in the sample code to 192.168.20.250.
+
+**Updated on April 10, 2017**  
+For all the events after April 15, we have a new IoTCS instance as the previous instance used for earlier events has expired. Since the Raspberry Pi was provisioned to work with the old IoTCS instance, you need to do this step to update the Raspberry Pi with new provision to work with the new IoTCS instance.
+
+    Login Raspberry Pi by:    ssh pi@192.168.20.251
+    Change directory to:    cd iot-workshop
+    Update content by:      git pull
+    Restart Raspberry Pi by:   sudo reboot
 
 After you have started up Raspberry Pi, wait for about 30-60 seconds, as there is some setup to start IoTCS client application automatically after some time delay. Then you should log in IoTCS instance and go to "Messages" page, check "Refresh every 5 seconds", and observe the message refresh.  Turn the "rotary angle switch" on the GrovePi, and you should see the "angle" reading changes.  This step is a quick test, to ensure Raspberry Pi has proper Internet connection, and the IoTCS client application has started up properly to work with IoTCS instance.
 
