@@ -92,6 +92,11 @@ You can go to message page directly:
 https://iottrial3227-usoraclecodeetrial57565.iot.us.oraclecloud.com/ui/?root=applicationID&applicationID=AAAAAATQOLYA-AE&applicationPageAAAAAATQOLYA-AE=app_dataAndExplorations&app_dataAndExplorations=appMessages
 
 ## Pac-Man on a String
+
+For background about the build and game mechanism, you can check out this instructable page:
+http://www.instructables.com/id/Pacman-on-a-String/
+
+On your computer, you can go to this webpage for display the Scoreboard and Leaderboard:
 score board:  https://apex.oracle.com/pls/apex/f?p=pacman
 
 After you get to the ScoreBoard / LeaderBoard page, please select your city on the dropdown list, to start recording games played in your city.
