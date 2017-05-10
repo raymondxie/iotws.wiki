@@ -49,13 +49,6 @@ Once you are on "oc-iotws" wifi network, please check you have Internet access b
 
 If there is any security setup blocking your computer to have direct access to Internet, stop here and raise the issue to conference organization to bypass such security setup. 
 
-## Network Switch
-Connect the Switch to conference network drop, and connect your computer using Ethernet cable to the Switch. Make sure your computer can go to Internet without any security block.
-
-This Switch will be used by Pac-Man on a String game box to send game events and scores to Oracle backend, as well as a computer to show the Scoreboard/Leaderboard. There is no way for the game box to bypass security check, so please make sure you have direct Internet access from the Switch, without any splash page asking for passcode, etc.
-
-Your computer is recommended to connect to Switch through Ethernet cable too, to ensure that it has good connection to Internet. The Scoreboard page showing on your computer, https://apex.oracle.com/pls/apex/f?p=pacman, has logic to receive game events and scores from Internet, so it is important to have a reliable Internet connection.
-
 ## Raspberry Pi
 The Raspberry Pi should be connected to router over an Ethernet to ensure reliable network connection.
 Once wired to router, the Raspberry Pi should get a fixed IP address: **192.168.20.251**. The Router is configured to reserve that IP address for the Raspberry Pi.
@@ -118,28 +111,43 @@ http://www.instructables.com/id/Pacman-on-a-String/
 
 Watch the videos - video 3 and video 4 as mentioned above, to familiarize yourself on the game.
 
+## Network Switch
+Connect the Switch to conference network drop, and connect your computer using Ethernet cable to the Switch. Make sure your computer can go to Internet without being blocked by conference or hotel splash page (such as inputting a passcode, or accepting a term conditions).
+
+This Switch will also be used by Pac-Man on a String game box to send game events and scores to Oracle backend. There is no way for the game box to bypass security check, so please make sure you have direct Internet access from the Switch, without any splash page asking for passcode, etc.
+
+If your laptop computer is not able to connect to Internet directly without any hurdles, stop here and raise the issue to Oracle coordinator onsite. Please DO NOT input any passcode or accept terms/conditions on the computer, as that computer is an equipment for testing direct Internet connection. 
+
+Your computer is recommended to connect to Switch through Ethernet cable all the time, the Scoreboard page showing on your computer, https://apex.oracle.com/pls/apex/f?p=pacman, has logic to receive game events and scores from Internet, so it is important to have a reliable Internet connection.
+
 ## Game Setup Steps
-1. Connect the conference network drop to the network Switch, and connect the laptop to the switch with network wire. Make sure that you can go to any public web page without being blocked by conference or hotel splash page (such as inputting a passcode, or accepting a term conditions). This is very important - because in next steps, the game box needs to send game scores and game events to Internet and that game box does not have a way to bypass the splash page. 
 
-If your laptop is not able to connect to Internet directly without any hurdles, stop here and raise the issue to Oracle coordinator onsite. Please DO NOT input any passcode or accept terms/conditions on the computer, as that computer is an equipment for testing direct Internet connection. 
+1. Put the LED strip onto the tripod, so it stands tall, with bottom portion of LED strip running on the table top.
 
-2. Put the LED strip onto the tripod, so it stands tall, with bottom portion of LED strip running on the table top.
+2. Connect the LED strip to game box - please align the marker so you can plug it in properly.
 
-3. Connect the LED strip to game box - please align the marker so you can plug it in properly.
+3. Connect the game box with a network cable to the network switch. Please ensure step 1 above has verified a direct Internet connection. The game box runs an Arduino Mega micro-controller, and it can not accept terms/conditions or input passcode. We need straight Internet connection here.
 
-4. Connect the game box with a network cable to the network switch. Please ensure step 1 above has verified a direct Internet connection. The game box runs an Arduino Mega micro-controller, and it can not accept terms/conditions or input passcode. We need straight Internet connection here.
-
-5. On your computer, you can go to this webpage for display the Scoreboard and Leaderboard:
-score board:  https://apex.oracle.com/pls/apex/f?p=pacman
-
+4. On your computer, you can go to this webpage for display the Scoreboard and Leaderboard: https://apex.oracle.com/pls/apex/f?p=pacman.
 After you get to the ScoreBoard / LeaderBoard page, the default value in the dropdown is "Global Ranking", which shows the Leaderboard of all events around the world. That page is view-only Leaderboard. To play and record game at your event, please select your city on the dropdown list, to start recording games played in your city.
-
 Press the button on the game box to start the game. The game lasts for about 50 seconds, and the LED turns to rainbow color to indicate the end of a game.
 
 6. Now, connect the power to the game box, and LED strip will light up. After about 10 seconds, the game box will start auto-play mode, and you should see / hear scoring on Scoreboard on the laptop.
 
 7. To start a new game for an actual player, press the button on the game box, and you hear a special sound on the Scoreboard, and game time (green bar) starts countdown.  When a game is over, an input box and a button will appear on score board. Please input player name, and click "Save Game Score" button. 
 
-**Note**: it is important to click the button, not just an Enter key. Also you have got only 15 seconds to save the score, Pac-man will kick in auto-play mode after 15 seconds - the input box and save button will disappear at that time.
+**Operation note
+It is important to click the button, not just an Enter key. Also you have got only 15 seconds to save the score, Pac-man will kick in auto-play mode after 15 seconds - the input box and save button will disappear at that time.
 
 Press the button on the game box to wake it up from auto-play mode, so a player can start game and take over the control of game movement.
+
+**Talking points
+1. The game box uses Arduino Mega board to run entire game logic (written in Arduino, a simplified version of C language), it also reads Joystick controller input, and controls the LED lighting. There are 5 different colors of LED dots, representing gems (emerald, sapphire, amethyst, gold), and running red dots as wasp (which can sting you). All LED dots are programmed to appear or disappear at random location and random time. 
+
+2. You control a 5-LED segment to move around by pushing joystick UP and DOWN. You collect gems to score by pushing joystick LEFT at the right location (center dots of 5-LED segment has higher score points), and run away to avoid being stung by wasp or proactively attack it to score, by pushing joystick RIGHT at the right moment.
+
+3. Arduino Ethernet shield is in charge of communication to MQTT broker on Internet. Whenever you start game, collect a gem and score(how many points), stung by wasp (and losing points), and game times up, all such game events and scores are being published at real-time.
+
+4. Scoreboard and Leaderboard web page is developed using Oracle Apex, with special MQTT code embedded on the Apex web page. So whenever a game event and score points happen, it is reflected on the Scoreboard real-time, with sound and score update.
+
+5. When game is over, you have a chance to save your play and score to be published on the Leaderboard. Your game score is saved in the Oracle Apex backend. You can view your ranking in your city, and among all events globally.
