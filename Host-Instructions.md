@@ -1,27 +1,42 @@
-**This page is intended for host instructors**
+**This instruction page is intended for host instructors**
 
-If you are a designated host instructor for Oracle Code event for a particular city, please contact Raymond Xie at yuhua.xie@oracle.com. I will give you some security credentials to access various components, and add you in the IoTCS instance.
+If you are a designated host instructor for Oracle Code event in a particular city, please contact Raymond Xie at yuhua.xie@oracle.com to get you some security credentials to access various components, including login to Raspberry Pi device, and login to the Oracle IoT Cloud Service (IoTCS) instance. By the time you try to set up at event site, you definitely should have the login information from Raymond already.
 
-## Laptops
-During each event, we will need one laptop for showing IoTCS console for IoTWorkshop, and another laptop for displaying Score Board for Pac-Man on a String game.
+This page will cover two stations: 1. IoT Workshop session; 2. Pac-Man on a String game.  They are two unrelated independent setup, and should be staffed by different people.
 
 ## Video recordings
-We have recorded a video explaining the actual details of IoT Workshop session. Please check it out here:
-[IoT Workshop session](https://youtu.be/8DLkhm8qAaE)
+We have recorded some videos explaining the actual details of IoT Workshop session. 
 
-We also made a video about the Pac-Man on a String game, explaining how you play the game, as well as how the game was built:
-[Pac-Man on a String](https://youtu.be/iVaPkm7NdwQ)
-
-As a host, you need to setup the equipment before you start the IoT Workshop session, or have the Pac-Man game ready for play. Here are the videos showing how to setup system and verify the setup is ready:
-
+1. The equipment/system setup details before event starts (usually done one day ahead of actual event at a conference center).
 [IoT Workshop setup](https://youtu.be/nIsMFwguG7s)
 
+2. The actual details of how to conduct an IoT Workshop session.
+[IoT Workshop session](https://youtu.be/8DLkhm8qAaE)
+
+3. The system setup details of Pac-Man on a String game, should be performed before the event starts.
 [Pac-Man on a String game setup](https://youtu.be/GSO547giA24)
 
-## Note
-The router and Raspberry Pi have been pre-configured to specific setup to work together. Also during participant's exercises, the sample code has the proper wifi and mqtt credentials, so it should just work.
+4. Here is a video explaining how you play the Pac-Man on a String game, as well as how the game was built:
+[Pac-Man on a String](https://youtu.be/iVaPkm7NdwQ)
 
-If there are any issues that you need to re-configure router or Raspberry Pi, please contact Raymond Xie at yuhua.xie@oracle.com.
+Please watch the videos to get an idea of what your tasks are - both setting up system and facilitating the operation. Then you will be able to ask additional questions during the video conference call with Raymond before the events. Well prepared hosts usually have much smoother and productive sessions.
+
+## Equipment
+For the IoT Workshop station, we have a Netis Router, Raspberry Pi and a laptop showing IoTCS UI console. For the Pac-Man on a String game, we have a network switch, game box, LED Strip, tripod post, and a laptop showing Scoreboard and Leaderboard.
+
+## Note about laptops
+During each Oracle Code event, we will need one laptop for showing IoTCS console for IoTWorkshop session, and another laptop for displaying ScoreBoard for Pac-Man on a String game. The event venue may or may not provide laptops, so check with Oracle event setup coordinator. If event venue does not provide laptops, any of your own laptop will work too - we just need show web pages. But do make sure your browser can display web pages properly during the setup time.
+
+***
+IoT Workshop System Setup
+***
+
+## Note about IoT Workshop system pre-configuration
+The Netis network router and Raspberry Pi have been pre-configured to specific setup to work together. Also during actual IoT Workshop sessions, the sample code has the proper wifi and mqtt credentials, so just upload the IoT device (participant's NodeMCU board), and it should work.
+
+The Raspberry Pi runs a MQTT broker/server to facilitate the message queue between NodeMCU and Raspberry Pi, also it runs IoTCS client code to communicate IoT data and messages to IoTCS cloud instance. They are all pre-configured to work out of box, except a step documented below to refresh security provision if we changed IoTCS cloud instance.
+
+If there are any issues that you need to re-configure router or Raspberry Pi, please contact Raymond Xie at yuhua.xie@oracle.com, to get the login credentials. It is very unlikely that you need re-configure setup, and definitely involve Raymond directly when you have to re-configure at your conference venue, so we know how to roll back to original state for next city.
 
 ## Network Router
 The first thing is to connect conference network connection wire to the router, start up the router, and wait for its AP network "oc-iotws" to be available.
@@ -29,10 +44,10 @@ The first thing is to connect conference network connection wire to the router, 
     AP: oc-iotws / IoTWorkshop
     IP range: 192.168.20.x
 
-Then you can connect your computer to the WiFi network, with "IoTWorkshop" as the WiFi password.
+Then you can connect your computer to the "oc-iotws" WiFi network, with "IoTWorkshop" as the WiFi password.
 Once you are on "oc-iotws" wifi network, please check you have Internet access by going to a public website. You should have direct Internet access, without any hotel or conference splash page asking for another credential.
 
-If there is any security setup blocking your computer to have direct access to Internet, raise the issue to conference organization to bypass such security setup.  
+If there is any security setup blocking your computer to have direct access to Internet, stop here and raise the issue to conference organization to bypass such security setup. 
 
 ## Network Switch
 Connect the Switch to conference network drop, and connect your computer using Ethernet cable to the Switch. Make sure your computer can go to Internet without any security block.
