@@ -1,6 +1,6 @@
 **This instruction page is intended for host instructors**
 
-If you are a designated host instructor for Oracle Code event in a particular city, please contact Raymond Xie at yuhua.xie@oracle.com to get you some security credentials to access various components, including login to Raspberry Pi device, and login to the Oracle IoT Cloud Service (IoTCS) instance. By the time you try to set up at event site, you definitely should have the login information from Raymond already.
+If you are a designated host instructor for IoT Workshop at Oracle Code event in a particular city, please contact Raymond Xie at yuhua.xie@oracle.com to get you some security credentials to access various components, including login to Raspberry Pi device, and login to the Oracle IoT Cloud Service (IoTCS) instance. By the time you try to set up at event site, you definitely should have the login information from Raymond already.
 
 This page will cover two stations: 1. IoT Workshop session; 2. Pac-Man on a String game.  They are two unrelated independent setup, and should be staffed by different people.
 
