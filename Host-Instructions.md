@@ -99,6 +99,27 @@ You can go to message page directly:
 
 https://iottrial3227-usoraclecodeetrial57565.iot.us.oraclecloud.com/ui/?root=applicationID&applicationID=AAAAAATQOLYA-AE&applicationPageAAAAAATQOLYA-AE=app_dataAndExplorations&app_dataAndExplorations=appMessages
 
+## Talking points
+1. Why IoT Workshop session - 
+help participants to learn IoT and set up development environment to program an IoT hardware device; show participant about Oracle IoT Cloud Service and how it accepts IoT data.
+
+2. NodeMCU board
+
+3. Raspberry Pi and GrovePi sensors
+
+4. MQTT protocol 
+
+5. IoTCS
+
+
+## Backup plan
+If the Internet connection simply does not work, we can still proceed with IoT Workshop session to set up the development environment for participants to program hardware device. 
+
+Experiment #1 does not require any network. It just blinks some LED lights to confirm that the development environment is setup properly, and participant can program NodeMCU device now.
+
+Experiment #2 does not require Internet connection, and can just utilize the local WiFi network of "oc-iotws". Since the MQTT broker is run on Raspberry Pi, which is under oc-iotws network, it can be accessed by NodeMCU as it will be on the same network.
+
+Experiment #3 - this will require Internet connection! If Internet fails, we just can not complete this exercise. The code on NodeMCU is essentially very similar to experiment #2, it just publishes message to a different MQTT channel that IoTCS client code on Raspberry Pi will pick up, and then forward to IoTCS cloud instance.
 
 ***
 **Pac-Man on a String Game Setup**
@@ -136,12 +157,12 @@ Press the button on the game box to start the game. The game lasts for about 50 
 
 7. To start a new game for an actual player, press the button on the game box, and you hear a special sound on the Scoreboard, and game time (green bar) starts countdown.  When a game is over, an input box and a button will appear on score board. Please input player name, and click "Save Game Score" button. 
 
-**Operation note
+##Operation note
 It is important to click the button, not just an Enter key. Also you have got only 15 seconds to save the score, Pac-man will kick in auto-play mode after 15 seconds - the input box and save button will disappear at that time.
 
 Press the button on the game box to wake it up from auto-play mode, so a player can start game and take over the control of game movement.
 
-**Talking points
+##Talking points
 1. The game box uses Arduino Mega board to run entire game logic (written in Arduino, a simplified version of C language), it also reads Joystick controller input, and controls the LED lighting. There are 5 different colors of LED dots, representing gems (emerald, sapphire, amethyst, gold), and running red dots as wasp (which can sting you). All LED dots are programmed to appear or disappear at random location and random time. 
 
 2. You control a 5-LED segment to move around by pushing joystick UP and DOWN. You collect gems to score by pushing joystick LEFT at the right location (center dots of 5-LED segment has higher score points), and run away to avoid being stung by wasp or proactively attack it to score, by pushing joystick RIGHT at the right moment.
