@@ -30,8 +30,8 @@ During each Oracle Code event, we will need one laptop for showing IoTCS console
 
 
 ***
+&#x1F534;  **IoT Workshop System Setup**
 ***
-**IoT Workshop System Setup**
 
 
 
@@ -128,8 +128,8 @@ Experiment #3 - this will require Internet connection! If Internet fails, we jus
 
 
 ***
+&#x1F534;  **Pac-Man on a String Game Setup**
 ***
-**Pac-Man on a String Game Setup**
 
 
 ## Background Information
