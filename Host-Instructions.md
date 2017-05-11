@@ -27,9 +27,13 @@ For the IoT Workshop station, we have a Netis Router, Raspberry Pi and a laptop 
 ## Note about laptops
 During each Oracle Code event, we will need one laptop for showing IoTCS console for IoTWorkshop session, and another laptop for displaying ScoreBoard for Pac-Man on a String game. The event venue may or may not provide laptops, so check with Oracle event setup coordinator. If event venue does not provide laptops, any of your own laptop will work too - we just need show web pages. But do make sure your browser can display web pages properly during the setup time.
 
+
+
+***
 ***
 **IoT Workshop System Setup**
-***
+
+
 
 ## Note about IoT Workshop system pre-configuration
 The Netis network router and Raspberry Pi have been pre-configured to specific setup to work together. Also during actual IoT Workshop sessions, the sample code has the proper wifi and mqtt credentials, so just upload the IoT device (participant's NodeMCU board), and it should work.
@@ -121,9 +125,12 @@ Experiment #2 does not require Internet connection, and can just utilize the loc
 
 Experiment #3 - this will require Internet connection! If Internet fails, we just can not complete this exercise. The code on NodeMCU is essentially very similar to experiment #2, it just publishes message to a different MQTT channel that IoTCS client code on Raspberry Pi will pick up, and then forward to IoTCS cloud instance.
 
+
+
+***
 ***
 **Pac-Man on a String Game Setup**
-***
+
 
 ## Background Information
 
