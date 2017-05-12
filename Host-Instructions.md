@@ -183,6 +183,7 @@ Press the button on the game box to wake it up from auto-play mode, so a player 
 
 ## Troubleshooting
 The conference network is always an uncertainty. If your laptop can reach Scoreboard page, but no sound or no score update when playing game, please check if the network has blocked those not-well-known ports, using "nc" or "nmap" command:
+
     nc -zv m11.cloudmqtt.com 13647
     sudo nmap -v -sU m11.cloudmqtt.com -p13647
 
