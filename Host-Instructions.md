@@ -107,13 +107,14 @@ https://iottrial3227-usoraclecodeetrial57565.iot.us.oraclecloud.com/ui/?root=app
 1. Why IoT Workshop session - 
 help participants to learn IoT and set up development environment to program an IoT hardware device; show participant about Oracle IoT Cloud Service and how it accepts IoT data.
 
-2. NodeMCU board
+2. NodeMCU board -
+A micro-controller with built-in WiFi chip, inexpensive yet very useful IoT device for prototype. It can be programmed with Arduino using C/C++ language, or Lua script. Less than $10, but practically an arduino board + wifi sheild. Lots of online resources and projects for participants to get started with many IoT projects.
 
 3. Raspberry Pi and GrovePi sensors
+Raspberry Pi is a miniature computer, which runs Raspbian (official OS), or many other OS images. Grove system is a great generic connector design for hooking up various sensors and components to Raspberry Pi or other boards without using jumper wires or soldering - great for quick prototypes.
 
 4. MQTT protocol 
-
-5. IoTCS
+A lightweight protocol especially suited for IoT implementation. It uses pub/sub programming model, to relay information across system, network, firewall, etc. to loosely couple various systems. 
 
 
 ## Backup plan
@@ -179,3 +180,12 @@ Press the button on the game box to wake it up from auto-play mode, so a player 
 4. Scoreboard and Leaderboard web page is developed using Oracle Apex, with special MQTT code embedded on the Apex web page. So whenever a game event and score points happen, it is reflected on the Scoreboard real-time, with sound and score update.
 
 5. When game is over, you have a chance to save your play and score to be published on the Leaderboard. Your game score is saved in the Oracle Apex backend. You can view your ranking in your city, and among all events globally.
+
+## Troubleshooting
+The conference network is always an uncertainty. If your laptop can reach Scoreboard page, but no sound or no score update when playing game, please check if the network has blocked those not-well-known ports, using "nc" or "nmap" command:
+    nc -zv m11.cloudmqtt.com 13647
+    sudo nmap -v -sU m11.cloudmqtt.com -p13647
+
+If the physical game box/LED lights seems to freeze, you can just unplug and plug back the power line to reset. It could be a network issue preventing the MQTT publish call. By resetting, hope we can get a good network connection at the second try.
+
+Also due to the shipment, some connection in the game box could become loose. Take out the bottom layer of the box, and you can touch those electric tapes around the connectors to make them better connected.
