@@ -59,8 +59,8 @@ Once wired to router, the Raspberry Pi should get a fixed IP address: **192.168.
 
 The Raspberry Pi is also configured to get WiFi connection from the "oc-iotws" with fixed IP address at **192.168.20.250**. This is for backup purpose (e.g. you've lost the Ethernet cable connecting Raspberry Pi to router). If using "wifi" option, participants need to change the MQTT host in the sample code to 192.168.20.250.
 
-**Updated on April 10, 2017**  
-For all the events after April 15, we have a new IoTCS instance as the previous instance used for earlier events has expired. Since the Raspberry Pi was provisioned to work with the old IoTCS instance, you need to do this step to update the Raspberry Pi with new provision to work with the new IoTCS instance.
+**Updated on June 6, 2017**  
+For all the events after June 6, we have a new IoTCS instance as the previous instances used for earlier events have expired. Since the Raspberry Pi was provisioned to work with those old IoTCS instances, you need to do this step to update the Raspberry Pi with new security provision to work with the new IoTCS instance.
 
     Login Raspberry Pi by:    ssh pi@192.168.20.251
     Change directory to:      cd iot-workshop
@@ -93,7 +93,7 @@ then wait for about 15-20 seconds, and you can pull the power cord.
 You must contact Raymond Xie at yuhua.xie@oracle.com, before the event, to add you in the IoTCS system, so that you can show the messages in IoTCS instance to participants.
 
 iotcs instance: 
-https://iottrial3227-usoraclecodeetrial57565.iot.us.oraclecloud.com/ui/
+https://internetofthintrial9653-usoraclecodeetrial57565.iot.us.oraclecloud.com/ui/
 
 Identity Domain: usoraclecodeetrial57565
 
@@ -101,7 +101,7 @@ Note: please contact Raymond at yuhua.xie@oracle.com to add your email for your 
 
 You can go to message page directly:
 
-https://iottrial3227-usoraclecodeetrial57565.iot.us.oraclecloud.com/ui/?root=applicationID&applicationID=AAAAAATQOLYA-AE&applicationPageAAAAAATQOLYA-AE=app_dataAndExplorations&app_dataAndExplorations=appMessages
+https://internetofthintrial9653-usoraclecodeetrial57565.iot.us.oraclecloud.com/ui/?root=applicationID&applicationID=AAAAAAW8KX4A-AE&app_dataAndExplorations=appMessages&applicationPageAAAAAAW8KX4A-AE=app_dataAndExplorations
 
 ## Talking points
 1. Why IoT Workshop session - 
