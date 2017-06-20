@@ -99,7 +99,9 @@ Identity Domain: usoraclecodeetrial57565
 
 Note: please contact Raymond at yuhua.xie@oracle.com to add your email for your access
 
-You can go to message page directly:
+After you login IoTCS console, please go to "Applications" -> "Oracle Code" -> "Data and Explorations" -> "Messages" tab, check "Auto Refresh Interval" to continually refresh the messages.
+
+This link will let you go to message page directly:
 
 https://internetofthintrial9653-usoraclecodeetrial57565.iot.us.oraclecloud.com/ui/?root=applicationID&applicationID=AAAAAAW8KX4A-AE&app_dataAndExplorations=appMessages&applicationPageAAAAAAW8KX4A-AE=app_dataAndExplorations
 
