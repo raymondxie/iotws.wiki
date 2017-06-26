@@ -24,9 +24,7 @@ We will use Arduino IDE for writing and uploading code to dev board. Please foll
 
 3. enable NodeMCU board support in Arduino IDE, [see details](https://github.com/raymondxie/iotws/wiki/Enable-NodeMCU);
 
-4. download and install driver for NodeMCU for [Windows](https://www.silabs.com/Support%20Documents/Software/CP210x_Windows_Drivers.zip), [Mac OSX](https://www.silabs.com/Support%20Documents/Software/Mac_OSX_VCP_Driver.zip), [Linux 3.x](https://www.silabs.com/documents/login/software/Linux-3-x-x-VCP-Driver-Source.zip) or [Linux 2.6.x](https://www.silabs.com/Support%20Documents/Software/Linux_2.6.x_VCP_Driver_Source.zip)
-
-This step is to let your computer recognize the board, and open a port for uploading code to the board.
+4. download and install driver for NodeMCU for [Windows](https://www.silabs.com/Support%20Documents/Software/CP210x_Windows_Drivers.zip), [Mac OSX](https://www.silabs.com/Support%20Documents/Software/Mac_OSX_VCP_Driver.zip), [Linux 3.x](https://www.silabs.com/documents/login/software/Linux-3-x-x-VCP-Driver-Source.zip) or [Linux 2.6.x](https://www.silabs.com/Support%20Documents/Software/Linux_2.6.x_VCP_Driver_Source.zip). This step is to let your computer recognize the board, and open a port for uploading code to the board.
 
 5. Download PubSubClient library
 Experiment 2 and 3 utilize MQTT (Messaging Queue Telemetry Transport), so we need install MQTT library into Arduino IDE, so our sample code can work with MQTT.
