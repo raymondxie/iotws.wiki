@@ -79,6 +79,14 @@ and restart the Raspberry Pi by:
 
 Sometimes, IoTCS client application starts too early before the router actually gains Internet access. That will lead to client application in a "bad" state. After you verify Raspberry Pi has Internet access by pinging a public website, a reboot of Raspberry Pi would resolve the issue.
 
+Sometimes, when Raspberry Pi is offline for too long, the "time" could be out of sync too much which causes the NTP no longer works. So to check this situation by type "date" on command line and the data time should be correct, to ensure the IoTCS client code can start up properly. If the data and time appears incorrect, please restart NTP server on Raspberry Pi:
+
+    sudo ntpd -gq
+    sudo /etc/init.d/ntp restart
+
+That will try to sync time with NTP time server. After a while, check with "date" command again, to ensure you have got correct time on Raspberry Pi.
+
+
 **To properly shutdown Raspberry Pi**
 
 Raspberry Pi is a computer, and you don't shut down computer by just pulling the power plug. If Raspberry Pi is not shut down properly, the SD card could be corrupted which leads to problem in its future tours.
