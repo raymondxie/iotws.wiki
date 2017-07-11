@@ -12,5 +12,6 @@ Now click the **Upload icon**, the right arrow icon on the top left of Arduino I
 
 Good job, you've sent out **Hello world** message to IoT world!
 
-Bonus point: you can hook up the LED in the kit to another pin, and modify the sketch code to blink your own LED at that pin. Here is ![a reference image on the wiring of LED](https://i1.wp.com/theappslab.com/wp-content/uploads/2016/09/blinkLED.jpg).
+**Bonus point**
+If your packet does not contain a LED, you can skip this exercise. If you have a LED in your packet, you can also hook up the LED in the kit to another pin, and modify the sketch code to blink your own LED at that pin, such as this wiring: ![a reference image on the wiring of LED](https://i1.wp.com/theappslab.com/wp-content/uploads/2016/09/blinkLED.jpg).
 
