@@ -102,6 +102,7 @@ You must contact Raymond Xie at yuhua.xie@oracle.com, before the event, to add y
 
 iotcs instance: 
 https://129.150.76.234/ui/?root=home
+(please ask Raymond for the login credentials)
 
 Identity Domain: usoracle40705
 
