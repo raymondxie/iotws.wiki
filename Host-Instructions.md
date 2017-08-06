@@ -59,8 +59,8 @@ Once wired to router, the Raspberry Pi should get a fixed IP address: **192.168.
 
 The Raspberry Pi is also configured to get WiFi connection from the "oc-iotws" with fixed IP address at **192.168.20.250**. This is for backup purpose (e.g. you've lost the Ethernet cable connecting Raspberry Pi to router). If using "wifi" option, participants need to change the MQTT host in the sample code to 192.168.20.250.
 
-**Updated on June 6, 2017**  
-For all the events after June 6, we have a new IoTCS instance as the previous instances used for earlier events have expired. Since the Raspberry Pi was provisioned to work with those old IoTCS instances, you need to do this step to update the Raspberry Pi with new security provision to work with the new IoTCS instance.
+**Updated on August 5th, 2017**  
+For all the events after August 5, we have a new IoTCS instance as the previous instances used for earlier events have expired. Since the Raspberry Pi was provisioned to work with those older IoTCS instances, you need to do this step to update the Raspberry Pi with new security provision to work with the new IoTCS instance.
 
     Login Raspberry Pi by:    ssh pi@192.168.20.251
     Change directory to:      cd iot-workshop
