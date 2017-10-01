@@ -101,7 +101,7 @@ then wait for about 15-20 seconds, and you can pull the power cord.
 You must contact Raymond Xie at yuhua.xie@oracle.com, before the event, to add you in the IoTCS system, so that you can show the messages in IoTCS instance to participants.
 
 iotcs instance: 
-https://129.150.76.234/ui/?root=home
+https://129.150.89.67/ui/?root=home
 (please ask Raymond for the login credentials)
 
 Identity Domain: usoracle40705
@@ -112,7 +112,7 @@ After you login IoTCS console, please go to "Applications" -> "Oracle Code" -> "
 
 This link will let you go to message page directly:
 
-https://129.150.76.234/ui/index.html?root=applicationID&applicationID=713591BC-33D1-412E-B439-8DA9377F7C80&applicationPage713591BC-33D1-412E-B439-8DA9377F7C80=app_dataAndExplorations&app_dataAndExplorations=appMessages
+https://129.150.89.67/ui/index.html?root=applicationID&applicationID=11FFCD8E-3806-44C4-892D-C9E1BC63AA8C&applicationPage11FFCD8E-3806-44C4-892D-C9E1BC63AA8C=app_dataAndExplorations&app_dataAndExplorations=appMessages
 
 ## Talking points
 1. Why IoT Workshop session - 
