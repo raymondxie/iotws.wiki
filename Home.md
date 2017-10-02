@@ -23,7 +23,7 @@ You may also find IDE Arduino IDE software from original website: [https://www.a
 
 2. install Arduino IDE on your computer, based on platform:  [Windows](https://www.arduino.cc/en/Guide/Windows), [Mac OSX](https://www.arduino.cc/en/Guide/MacOSX), or [Linux](https://www.arduino.cc/en/Guide/Linux).
 
-3. enable NodeMCU board support in Arduino IDE, [see details](https://github.com/raymondxie/iotws/wiki/Enable-NodeMCU);
+3. enable NodeMCU board support in Arduino IDE, [see details](https://github.com/raymondxie/iotws/wiki/Enable-NodeMCU). Over conference WiFi, sometimes it takes long time to install this board library due to unreliable WiFi, please use the network cable at the desk and disable the WiFi for this step.
 
 4. download and install driver for NodeMCU for [Windows](https://www.silabs.com/Support%20Documents/Software/CP210x_Windows_Drivers.zip), [Mac OSX](https://www.silabs.com/Support%20Documents/Software/Mac_OSX_VCP_Driver.zip), [Linux 3.x](https://www.silabs.com/documents/login/software/Linux-3-x-x-VCP-Driver-Source.zip) or [Linux 2.6.x](https://www.silabs.com/Support%20Documents/Software/Linux_2.6.x_VCP_Driver_Source.zip). This step is to let your computer recognize the board, and open a port for uploading code to the board.
 
